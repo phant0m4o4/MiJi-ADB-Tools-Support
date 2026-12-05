@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Support · 技术支持 · MiJi ADB Tools</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, -apple-system, sans-serif;
+      color: #18282d;
+      background: #fafcfb;
+      --link: #08625c;
+      --muted: #48595d;
+      --line: #cbd9d6;
+    }
+    body { max-width: 44rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 5vw, 3rem) 3rem; line-height: 1.65; }
+    header { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline; gap: .5rem 1rem; padding: .25rem 0 1rem; border-bottom: 1px solid var(--line); }
+    header strong { letter-spacing: -.025em; }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+    a { color: var(--link); text-underline-offset: .2em; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: .2rem; }
+    h1, h2 { line-height: 1.2; }
+    h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 1.5rem 0 .5rem; }
+    h2 { font-size: 1.25rem; margin: 2rem 0 .6rem; }
+    p { margin: .4rem 0 1rem; }
+    .intro { color: var(--muted); }
+    details { border-bottom: 1px solid var(--line); }
+    summary { padding: .8rem 0; font-weight: 600; cursor: pointer; }
+    ol { padding-inline-start: 1.6rem; }
+    article { scroll-margin-top: 1rem; }
+    #zh-Hans { display: none; }
+    #zh-Hans:target { display: block; }
+    #zh-Hans:target ~ #en { display: none; }
+    .policy-link { margin-top: 1rem; }
+    footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #e6eeec; background: #171e20; --link: #8bdad1; --muted: #b5c4c1; --line: #414f50; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>MiJi ADB Tools</strong>
+    <nav aria-label="Language / 语言">
+      <a href="#en" lang="en" hreflang="en">English</a>
+      <a href="#zh-Hans" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+    </nav>
+  </header>
+  <main>
+    <article id="zh-Hans" lang="zh-Hans" aria-labelledby="title-zh">
+      <h1 id="title-zh">技术支持</h1>
+      <p class="intro">秘际 ADB 工具箱适用于 macOS 14 或更高版本，已内置 ADB。</p>
+      <p><a href="https://github.com/phant0m4o4/MiJi-ADB-Tools-Support/releases">下载 macOS 正式版及校验文件</a></p>
+      <h2>连接第一台设备</h2>
+      <ol>
+        <li>在 Android 开发者选项中打开「USB 调试」，用支持数据传输的 USB 线连接 Mac。</li>
+        <li>解锁 Android 设备，在设备上允许这台 Mac 调试。</li>
+        <li>在工具箱选「本地设备」，刷新列表，选择设备并点「连接设备」。</li>
+      </ol>
+      <h2>常见问题</h2>
+      <details>
+        <summary>为什么 USB 设备没有出现或一直待授权？</summary>
+        <p>解锁设备，检查调试授权弹窗。若 Mac 询问是否允许连接配件，请允许后再刷新。列表仍为空时，可换一根数据线，并在工具箱侧栏打开「连接诊断」查看内置 ADB 的状态。</p>
+      </details>
+      <details>
+        <summary>为什么无线配对成功，仍然连不上？</summary>
+        <p>Mac 与设备需要在同一局域网。首次配对使用 Android「使用配对码配对设备」窗口中的端口和六位码。配对成功后，返回 Android「无线调试」主页，将该页的 IP 地址和连接端口输入工具箱。已配对的设备也可以在 Wi-Fi 列表中重新扫描并连接。</p>
+      </details>
+      <details>
+        <summary>如何恢复流畅的投屏？</summary>
+        <p>实时视频中断后，工具箱会改为定时截图。确认设备仍然在线，打开投屏右侧的「控制」面板，点「重试实时视频」。</p>
+      </details>
+      <h2>反馈问题</h2>
+      <p>技术支持和隐私咨询请写信至 <a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a>。</p>
+      <p>请附上工具箱版本、macOS 和 Android 版本、USB 或 Wi-Fi 连接方式，以及能复现问题的步骤。提供错误信息时，请先移除账号、设备序列号、网络地址、配对码和个人文件路径。</p>
+      <p class="policy-link"><a href="../privacy/#zh-Hans" hreflang="zh-Hans">阅读隐私政策</a></p>
+    </article>
+    <article id="en" lang="en" aria-labelledby="title-en">
+      <h1 id="title-en">Product support</h1>
+      <p class="intro">MiJi ADB Tools runs on macOS 14 or later and includes ADB.</p>
+      <p><a href="https://github.com/phant0m4o4/MiJi-ADB-Tools-Support/releases">Download the macOS release and checksum</a></p>
+      <h2>Connect your first device</h2>
+      <ol>
+        <li>Enable USB debugging in Android Developer options and connect the device to your Mac with a USB data cable.</li>
+        <li>Unlock the Android device and accept the debugging prompt for this Mac.</li>
+        <li>In MiJi ADB Tools, choose Local, refresh the list, select the device, and click Connect.</li>
+      </ol>
+      <h2>Common questions</h2>
+      <details>
+        <summary>Why is my USB device missing or waiting for authorization?</summary>
+        <p>Unlock the device and check for a debugging prompt. If macOS asks to allow the accessory, allow it and refresh the list. If the list stays empty, try another data cable and open Connection diagnostics in the app sidebar to check the bundled ADB service.</p>
+      </details>
+      <details>
+        <summary>Why can’t I connect after wireless pairing?</summary>
+        <p>Keep the Mac and device on the same local network. For the first pairing, use the port and six-digit code from Android’s “Pair device with pairing code” dialog. After pairing, return to the main Wireless debugging screen and enter the IP address and connection port shown there. You can also scan the Wi-Fi list again to connect to a paired device.</p>
+      </details>
+      <details>
+        <summary>How do I restore smooth screen mirroring?</summary>
+        <p>When the live stream stops, the app falls back to periodic screenshots. Check that the device is still connected, open the Controls panel on the right of the mirror, and click Retry live video.</p>
+      </details>
+      <h2>Report a problem</h2>
+      <p>For technical support or privacy questions, email <a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a>.</p>
+      <p>Include the app, macOS, and Android versions, whether you used USB or Wi-Fi, and the steps that reproduce the issue. Before sharing an error message, remove account details, device serial numbers, network addresses, pairing codes, and personal file paths.</p>
+      <p class="policy-link"><a href="../privacy/#en" hreflang="en">Read the privacy policy</a></p>
+    </article>
+  </main>
+  <footer>© 2026 Wuxi Chiteng Software Development Co., Ltd.</footer>
+</body>
+</html>

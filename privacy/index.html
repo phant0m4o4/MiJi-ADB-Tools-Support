@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>MiJi ADB Tools · Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    body { max-width: 46rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 5vw, 3rem) 3rem; line-height: 1.65; color: #202a30; background: #fff; }
+    nav { display: flex; flex-wrap: wrap; gap: .2rem .85rem; padding-bottom: .9rem; border-bottom: 1px solid #ccd2d5; }
+    a { color: #185b76; text-underline-offset: .2em; }
+    a:focus-visible, article:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    h1, h2 { text-wrap: balance; line-height: 1.25; }
+    h1 { margin: 1.5rem 0 .4rem; font-size: clamp(1.7rem, 4vw, 2.2rem); }
+    h2 { margin: 1.6rem 0 .45rem; font-size: 1.2rem; }
+    p { margin: .5rem 0; }
+    time { color: #52616a; font-size: .9rem; }
+    article { scroll-margin-top: 1rem; overflow-wrap: break-word; }
+    article:not(#en) { display: none; }
+    article:not(#en):target { display: block; }
+    article:target ~ #en { display: none; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8ecee; background: #1d2022; }
+      nav { border-color: #48525a; }
+      a { color: #8ed6f0; }
+      time { color: #bac3c8; }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Language">
+    <a href="#en" lang="en" hreflang="en">English</a>
+    <a href="#zh-Hans" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+    <a href="#zh-Hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+    <a href="#ja" lang="ja" hreflang="ja">日本語</a>
+    <a href="#ko" lang="ko" hreflang="ko">한국어</a>
+    <a href="#de" lang="de" hreflang="de">Deutsch</a>
+    <a href="#fr" lang="fr" hreflang="fr">Français</a>
+    <a href="#es" lang="es" hreflang="es">Español</a>
+    <a href="#pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+    <a href="#ru" lang="ru" hreflang="ru">Русский</a>
+  </nav>
+  <main>
+    <article lang="zh-Hans" id="zh-Hans" aria-labelledby="title-zh-Hans" tabindex="-1">
+      <h1 id="title-zh-Hans">隐私政策</h1>
+      <p><time datetime="2026-12-05">更新于 2026 年 12 月 5 日</time></p>
+      <p>本应用由 Wuxi Chiteng Software Development Co., Ltd. 运营。</p>
+      <p>本政策适用于 macOS 版秘际 ADB 工具箱（MiJi ADB Tools）。使用本应用无需注册账号。应用不含广告或使用情况统计，不会自动将设备内容、标识符或诊断报告发送给开发者或分析服务。</p>
+      <h2>连接设备</h2>
+      <p>工具箱通过 Mac 上的本地 ADB 服务发现和连接设备，可与其他开发工具共用兼容的服务。通过 USB 或 Wi-Fi 连接时，工具箱会读取设备标识、型号、Android 版本及连接状态。无线发现使用 Bonjour 查找局域网中的无线调试服务。配对时，ADB 使用你输入的地址、端口和配对码。为便于再次连接，Mac 上的 ADB 可保留认证密钥，Android 设备可保留对这台 Mac 的信任记录。</p>
+      <h2>工具访问哪些数据</h2>
+      <p>各项操作针对你选定的设备。应用管理读取已安装应用的名称、版本和图标。文件传输和 APK 安装使用你选择的文件。投屏将 Android 画面传到 Mac，并将你的控制操作发回 Android。Logcat 日志、Shell 命令与输出、故障报告可能包含应用活动、设备标识和其他个人信息。</p>
+      <h2>数据保存在何处</h2>
+      <p>语言设置与收藏保存在 Mac 上。收藏项可包含别名、型号、设备或连接标识，以及硬件标识。应用图标只在内存中用于当前列表。截图和录屏分别保存在设备的 Pictures 和 Movies 目录。Mac 会为视频预览和故障报告创建临时文件。应用会尝试清理用完的临时文件；操作中断时可能留下副本。Logcat 和 Shell 的输出保存在设备会话中，导出的副本会留在你保存的位置。</p>
+      <h2>你可以如何管理</h2>
+      <p>在「收藏」中取消收藏即可删除已保存的设备条目，在「设置」中可更改语言。要撤销调试授权，请在 Android 开发者选项中忘记已配对的 Mac，或撤销 USB 调试授权。断开连接会结束工具箱的设备会话。配对信任和已保存的文件会继续保留。</p>
+      <p>导出的文件保存在你选择的位置。可用设备文件管理器删除设备上的副本，在 Mac 上用 Finder（访达）删除本机副本。分享前请检查内容与文件名是否含个人信息。如果你选择同步目录、分享导出文件或运行会访问其他服务的命令，所选目的地可能收到相应数据。</p>
+      <h2>在线页面</h2>
+      <p>隐私政策和支持页的在线版本使用 GitHub Pages 托管。访问这些网页时，GitHub 出于安全目的会记录并保存访客的 IP 地址。在应用设置中阅读政策时，打开的是本地文件，无需访问 GitHub。</p>
+      <h2>隐私与支持</h2>
+      <p>如有隐私问题，或希望我们删除你之前发给我们的信息，请联系 <a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a>。如果你主动发来邮件，我们会收到你的邮箱地址、邮件正文和你选择附上的文件，并用它们处理你的请求。</p>
+    </article>
+    <article lang="zh-Hant" id="zh-Hant" aria-labelledby="title-zh-Hant" tabindex="-1">
+      <h1 id="title-zh-Hant">隱私權政策</h1>
+      <p><time datetime="2026-12-05">更新於 2026 年 12 月 5 日</time></p>
+      <p>本 App 由 Wuxi Chiteng Software Development Co., Ltd. 營運。</p>
+      <p>本政策適用於 macOS 版秘際 ADB 工具箱（MiJi ADB Tools）。使用本 App 無須註冊帳號。App 不含廣告，也不統計使用情形，不會自動將裝置內容、識別碼或診斷報告傳送給開發者或分析服務。</p>
+      <h2>連接裝置</h2>
+      <p>工具箱透過 Mac 上的本機 ADB 服務尋找並連接裝置，也能與其他開發工具共用相容的服務。透過 USB 或 Wi-Fi 連線時，工具箱會讀取裝置識別碼、機型、Android 版本和連線狀態。Bonjour 用來尋找區域網路中的無線偵錯服務。配對時，ADB 會使用你輸入的位址、連接埠和配對碼。為方便再次連線，Mac 上的 ADB 可保留驗證金鑰，Android 裝置可保留對這台 Mac 的信任記錄。</p>
+      <h2>工具會存取哪些資料</h2>
+      <p>各項操作會在你選取的裝置上執行。應用程式管理功能會讀取已安裝 App 的名稱、版本與圖像。檔案傳輸和 APK 安裝會使用你選取的檔案。螢幕鏡像會將 Android 畫面傳到 Mac，並將你的控制操作送回 Android。Logcat 記錄、Shell 指令與輸出、錯誤報告可能包含 App 活動、裝置識別碼與其他個人資料。</p>
+      <h2>資料儲存位置</h2>
+      <p>語言設定和收藏項目均儲存在 Mac 上。收藏可包含別名、機型、裝置或連線識別碼，以及硬體識別碼。App 圖像只在記憶體中供目前的列表使用。截圖與螢幕錄影會分別存入裝置的 Pictures 和 Movies 目錄。Mac 會為影片預覽和錯誤報告建立暫存檔。App 會嘗試清除使用完畢的暫存檔，操作中斷時可能留下副本。Logcat 與 Shell 的輸出保留在裝置工作階段中，匯出的副本會留在你選擇的位置。</p>
+      <h2>如何管理資料</h2>
+      <p>取消收藏可刪除已儲存的裝置項目。你也可以在設定中變更語言。若要撤銷偵錯授權，請在 Android 開發人員選項中忘記已配對的 Mac，或撤銷 USB 偵錯授權。中斷連線會結束工具箱的裝置工作階段，配對信任和已儲存的檔案會繼續保留。</p>
+      <p>匯出的檔案會存到你選擇的位置。你可用裝置的檔案管理器刪除裝置上的副本，在 Mac 上用 Finder 刪除本機副本。分享前請檢查內容和檔名是否含個人資料。如果你選用同步資料夾、分享匯出檔案，或執行會連接其他服務的指令，所選的目的地可能收到相關資料。</p>
+      <h2>線上網頁</h2>
+      <p>隱私權政策和支援頁面的線上版本由 GitHub Pages 代管。瀏覽這些網頁時，GitHub 會基於安全目的記錄並保存訪客的 IP 位址。在 App 設定中閱讀政策時，開啟的是本機檔案，無需連線至 GitHub。</p>
+      <h2>隱私與支援</h2>
+      <p>如有隱私疑問，或希望我們刪除你先前寄給我們的資料，請聯絡 <a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a>。當你主動來信時，我們會收到你的電子郵件地址、信件內容及你選擇附上的檔案，並使用這些資料處理你的請求。</p>
+    </article>
+    <article lang="ja" id="ja" aria-labelledby="title-ja" tabindex="-1">
+      <h1 id="title-ja">プライバシーポリシー</h1>
+      <p><time datetime="2026-12-05">2026年12月5日更新</time></p>
+      <p>本アプリは Wuxi Chiteng Software Development Co., Ltd. が運営しています。</p>
+      <p>このポリシーは macOS 版 MiJi ADB Tools に適用されます。アカウントは不要です。アプリに広告や利用状況の分析機能はありません。端末内のデータ、識別子、診断レポートが開発者や分析サービスに自動送信されることはありません。</p>
+      <h2>端末との接続</h2>
+      <p>端末の検出と接続には Mac 上のローカル ADB サービスを使います。互換性のあるサービスを他の開発ツールと共有する場合があります。USB または Wi-Fi 接続では、端末の識別子、機種、Android のバージョン、接続状態を参照します。Bonjour でローカルネットワーク内のワイヤレスデバッグサービスを検出し、入力したアドレス、ポート、ペア設定コードを使って ADB が端末とペア設定します。再接続のために Mac 上の ADB に認証鍵が、Android 端末に信頼情報が残る場合があります。</p>
+      <h2>各ツールが扱うデータ</h2>
+      <p>操作の対象は選択した端末です。アプリ管理ではインストール済みアプリの名前、バージョン、アイコンを読み取ります。転送や APK のインストールには選択したファイルを使います。ミラーリングでは Android の画面を Mac に送り、操作入力を Android に返します。Logcat のログ、Shell のコマンドと出力、バグレポートには、アプリの動作、端末識別子、その他の個人情報が含まれる場合があります。</p>
+      <h2>保存先</h2>
+      <p>言語設定とお気に入りは Mac に保存されます。お気に入りには別名、機種、端末または接続の識別子、ハードウェア識別子が含まれる場合があります。アプリのアイコンは現在の一覧用にメモリに保持します。スクリーンショットは端末の Pictures に、画面収録は Movies に保存します。動画プレビューとバグレポートには Mac の一時ファイルを使います。アプリは不要になった一時ファイルの削除を試みますが、操作が中断すると残る場合があります。Logcat と Shell の出力は端末とのセッション中に保持され、書き出したコピーは保存先に残ります。</p>
+      <h2>管理と削除</h2>
+      <p>お気に入りから端末を削除すると、その登録情報を消去できます。表示言語は設定で変更できます。信頼関係を解除するには、Android の開発者向けオプションで Mac とのペア設定を解除するか、USB デバッグの許可を取り消してください。切断すると端末とのセッションは終了しますが、信頼情報と保存済みファイルは残ります。</p>
+      <p>書き出したファイルは選択した場所に保存されます。端末上のコピーは端末のファイル管理機能で、Mac 上のコピーは Finder で削除できます。共有前にファイルの内容と名前に個人情報が含まれていないか確認してください。同期フォルダを選んだ場合、ファイルを共有した場合、または別のサービスに接続するコマンドを実行した場合は、指定した相手にデータが送られることがあります。</p>
+      <h2>ウェブページ</h2>
+      <p>本ポリシーとサポートページのオンライン版は GitHub Pages で公開されます。これらのページにアクセスすると、GitHub はセキュリティのため訪問者の IP アドレスを記録し、保存します。アプリの設定で開くポリシーはローカルファイルのため、閲覧時に GitHub への接続は発生しません。</p>
+      <h2>プライバシーに関するお問い合わせ</h2>
+      <p>プライバシーに関するご質問や、以前お送りいただいた情報の削除依頼は、<a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a> までご連絡ください。メールをお送りいただくと、メールアドレス、本文、お客様が添付したファイルを受け取り、お問い合わせへの対応に使用します。</p>
+    </article>
+    <article lang="ko" id="ko" aria-labelledby="title-ko" tabindex="-1">
+      <h1 id="title-ko">개인정보 처리방침</h1>
+      <p><time datetime="2026-12-05">2026년 12월 5일 갱신</time></p>
+      <p>이 앱은 Wuxi Chiteng Software Development Co., Ltd.에서 운영합니다.</p>
+      <p>이 방침은 macOS용 MiJi ADB Tools에 적용됩니다. 계정 없이 이용할 수 있으며 앱에 광고나 사용 통계 분석 기능은 없습니다. 기기 콘텐츠, 식별자 또는 진단 보고서를 개발자나 분석 서비스로 자동 전송하지 않습니다.</p>
+      <h2>기기 연결</h2>
+      <p>앱은 Mac의 로컬 ADB 서비스를 통해 기기를 찾고 연결합니다. 다른 개발 도구와 호환되는 서비스를 함께 사용할 수 있습니다. USB 또는 Wi-Fi 연결에는 기기 식별자, 모델, Android 버전 및 연결 상태가 사용됩니다. Bonjour로 로컬 네트워크의 무선 디버깅 서비스를 찾고, ADB는 사용자가 입력한 주소, 포트, 페어링 코드로 기기를 페어링합니다. 다음 연결을 위해 Mac의 ADB가 인증 키를, Android 기기가 신뢰 기록을 보관할 수 있습니다.</p>
+      <h2>도구가 사용하는 데이터</h2>
+      <p>도구는 사용자가 선택한 기기에서 작동합니다. 앱 관리 기능은 설치된 앱의 이름, 버전, 아이콘을 읽습니다. 파일 전송 및 APK 설치에는 사용자가 선택한 파일을 사용합니다. 화면 미러링은 Android 화면을 Mac으로 보내고 제어 입력을 Android로 전달합니다. Logcat 로그, Shell 명령 및 출력, 버그 보고서에는 앱 활동, 기기 식별자 등의 개인정보가 포함될 수 있습니다.</p>
+      <h2>저장 위치</h2>
+      <p>언어 설정과 즐겨찾기는 Mac에 저장됩니다. 즐겨찾기에는 별칭, 모델, 기기 또는 연결 식별자와 하드웨어 식별자가 포함될 수 있습니다. 앱 아이콘은 현재 목록을 표시하는 동안 메모리에 보관합니다. 스크린샷은 기기의 Pictures 폴더에, 화면 녹화는 Movies 폴더에 저장합니다. 동영상 미리보기와 버그 보고서에는 Mac의 임시 파일을 사용합니다. 앱은 사용이 끝난 임시 파일을 삭제하려고 하지만 작업이 중단되면 사본이 남을 수 있습니다. Logcat과 Shell 출력은 기기 세션에 보관되며, 내보낸 사본은 저장한 위치에 남습니다.</p>
+      <h2>데이터 관리</h2>
+      <p>즐겨찾기에서 항목을 제거하면 해당 기기의 저장된 항목이 삭제됩니다. 언어는 설정에서 변경할 수 있습니다. 기기 신뢰를 해제하려면 Android 개발자 옵션에서 페어링한 Mac을 삭제하거나 USB 디버깅 승인을 취소하세요. 연결을 끊으면 앱 세션이 종료되지만 신뢰 기록과 저장한 파일은 그대로 남습니다.</p>
+      <p>내보낸 파일은 사용자가 선택한 위치에 저장됩니다. 기기의 파일 관리자로 Android에 저장한 사본을, Finder로 Mac에 저장한 사본을 삭제할 수 있습니다. 파일을 공유하기 전에 내용과 이름에 개인정보가 있는지 확인하세요. 동기화 폴더를 선택하거나 파일을 공유하거나 다른 서비스에 접속하는 명령을 실행하면 해당 대상으로 데이터가 전송될 수 있습니다.</p>
+      <h2>웹페이지</h2>
+      <p>이 방침과 지원 페이지의 온라인 버전은 GitHub Pages에서 제공합니다. 이 페이지를 방문하면 GitHub에서 보안을 위해 방문자의 IP 주소를 기록하고 보관합니다. 앱 설정에서 방침을 열 때는 로컬 파일을 읽으므로 GitHub에 연결하지 않습니다.</p>
+      <h2>개인정보 문의</h2>
+      <p>개인정보 관련 질문이 있거나 이전에 보내신 정보의 삭제를 요청하려면 <a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a> 주소로 연락해 주세요. 직접 이메일을 보내시면 이메일 주소, 본문, 직접 첨부한 파일을 받아 문의 처리에 사용합니다.</p>
+    </article>
+    <article lang="de" id="de" aria-labelledby="title-de" tabindex="-1">
+      <h1 id="title-de">Datenschutzerklärung</h1>
+      <p><time datetime="2026-12-05">Stand: 5. Dezember 2026</time></p>
+      <p>Wuxi Chiteng Software Development Co., Ltd. betreibt diese App.</p>
+      <p>Diese Erklärung gilt für MiJi ADB Tools für macOS. Sie können die App ohne Konto verwenden. Sie enthält keine Werbung und erfasst keine Nutzungsstatistiken. Geräteinhalte, Kennungen und Diagnoseberichte werden nicht automatisch an den Entwickler oder an einen Analysedienst gesendet.</p>
+      <h2>Geräte verbinden</h2>
+      <p>Die App sucht und verbindet Geräte über einen lokalen ADB-Dienst auf Ihrem Mac. Andere Entwicklungswerkzeuge können denselben Dienst verwenden, wenn er kompatibel ist. Bei Verbindungen über USB oder WLAN werden Gerätekennung, Modell, Android-Version und Verbindungsstatus verwendet. Bonjour findet drahtlose Debugging-Dienste im lokalen Netzwerk. ADB verwendet die eingegebene Adresse, den Port und den Kopplungscode, um das Gerät zu koppeln. Für spätere Verbindungen können auf dem Mac ADB-Schlüssel und auf dem Android-Gerät Autorisierungen gespeichert bleiben.</p>
+      <h2>Worauf die Werkzeuge zugreifen</h2>
+      <p>Die Werkzeuge arbeiten mit dem ausgewählten Gerät. Die App-Verwaltung liest die installierten Apps, ihre Versionen und Symbole aus. Für Dateiübertragungen und APK-Installationen werden die von Ihnen ausgewählten Dateien verwendet. Bei der Bildschirmspiegelung überträgt die App das Android-Bild auf den Mac und Ihre Steuereingaben zurück an Android. Logcat, Shell und Fehlerberichte können Befehle, App-Aktivitäten, Gerätekennungen und weitere personenbezogene Daten enthalten.</p>
+      <h2>Wo Daten gespeichert werden</h2>
+      <p>Spracheinstellung und Favoriten werden auf dem Mac gespeichert. Ein Favorit kann einen Alias, das Modell sowie Geräte-, Verbindungs- und Hardwarekennungen enthalten. App-Symbole bleiben für die aktuelle Liste im Arbeitsspeicher. Bildschirmfotos und -aufnahmen werden auf dem Gerät in Pictures bzw. Movies gespeichert. Auf dem Mac verwendet die App temporäre Dateien für Videovorschauen und Fehlerberichte. Sie versucht, diese Dateien nach der Verwendung zu löschen. Nach einer Unterbrechung können Kopien zurückbleiben. Ausgaben von Logcat und der Shell werden in der Gerätesitzung vorgehalten. Exportierte Kopien bleiben am gewählten Speicherort.</p>
+      <h2>Ihre Möglichkeiten</h2>
+      <p>Um einen gespeicherten Geräteeintrag zu löschen, entfernen Sie ihn aus den Favoriten. Die Sprache lässt sich in den Einstellungen ändern. Um eine Autorisierung zu widerrufen, entfernen Sie in den Android-Entwickleroptionen den gekoppelten Mac oder widerrufen Sie die USB-Debugging-Autorisierungen. Das Trennen der Verbindung beendet die Sitzung. Autorisierungen und gespeicherte Dateien bleiben erhalten.</p>
+      <p>Exporte werden am gewählten Ziel gespeichert. Kopien auf dem Gerät können Sie im Dateimanager löschen, Kopien auf dem Mac im Finder. Prüfen Sie vor dem Teilen den Inhalt und den Namen der Datei auf personenbezogene Daten. Wenn Sie einen synchronisierten Ordner wählen, einen Export teilen oder einen Befehl ausführen, der einen anderen Dienst kontaktiert, kann das gewählte Ziel diese Daten erhalten.</p>
+      <h2>Webseiten</h2>
+      <p>Die Onlinefassungen dieser Erklärung und der Supportseite werden auf GitHub Pages gehostet. Bei einem Besuch protokolliert und speichert GitHub die IP-Adresse zu Sicherheitszwecken. In den App-Einstellungen wird die Erklärung aus einer lokalen Datei geladen, ohne GitHub zu kontaktieren.</p>
+      <h2>Datenschutz und Kontakt</h2>
+      <p>Bei Fragen zum Datenschutz oder wenn Sie uns bereits zugesandte Informationen löschen lassen möchten, schreiben Sie an <a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a>. Wenn Sie uns schreiben, erhalten wir Ihre E-Mail-Adresse, Ihre Nachricht und die von Ihnen beigefügten Dateien. Wir verwenden diese Angaben, um Ihr Anliegen zu bearbeiten.</p>
+    </article>
+    <article lang="fr" id="fr" aria-labelledby="title-fr" tabindex="-1">
+      <h1 id="title-fr">Politique de confidentialité</h1>
+      <p><time datetime="2026-12-05">Mise à jour le 5 décembre 2026</time></p>
+      <p>Cette application est exploitée par Wuxi Chiteng Software Development Co., Ltd.</p>
+      <p>Cette politique concerne MiJi ADB Tools pour macOS. Vous pouvez utiliser l’application sans compte. Elle ne contient ni publicité ni outil de mesure d’audience. Elle n’envoie pas automatiquement le contenu des appareils, leurs identifiants ou les rapports de diagnostic au développeur ou à un service d’analyse.</p>
+      <h2>Connexion aux appareils</h2>
+      <p>Pour détecter et connecter les appareils, l’application utilise un service ADB local sur votre Mac. Elle peut partager un service compatible avec d’autres outils de développement. Les connexions USB et Wi-Fi utilisent l’identifiant de l’appareil, son modèle, sa version d’Android et son état de connexion. Bonjour détecte les services de débogage sans fil sur votre réseau. Pour associer l’appareil, ADB utilise l’adresse, le port et le code que vous saisissez. Des clés d’authentification peuvent rester sur le Mac et des autorisations sur Android pour les connexions suivantes.</p>
+      <h2>Données accessibles aux outils</h2>
+      <p>Les outils agissent sur l’appareil sélectionné. Le gestionnaire d’applications lit la liste des applications installées, leurs versions et leurs icônes. Les transferts et l’installation d’APK utilisent les fichiers que vous choisissez. La recopie d’écran transmet l’image d’Android au Mac et vos commandes de contrôle à Android. Logcat, le shell et les rapports de bugs peuvent contenir des commandes, des traces d’activité des applications, des identifiants d’appareils et d’autres données personnelles.</p>
+      <h2>Conservation des données</h2>
+      <p>La langue et les favoris sont enregistrés sur le Mac. Un favori peut contenir un alias, le modèle, un identifiant d’appareil ou de connexion et un identifiant matériel. Les icônes restent en mémoire pour la liste en cours. Les captures d’écran sont enregistrées dans Pictures et les vidéos dans Movies sur l’appareil. Sur le Mac, les aperçus vidéo et les rapports de bugs utilisent des fichiers temporaires. L’application essaie de les effacer après utilisation. Des copies peuvent subsister en cas d’interruption. Les sorties de Logcat et du Shell sont conservées dans la session de l’appareil. Les copies exportées restent à l’emplacement choisi.</p>
+      <h2>Vos choix</h2>
+      <p>Retirez un appareil des favoris pour supprimer sa fiche enregistrée. La langue se modifie dans les réglages. Pour révoquer une autorisation, ouvrez les options pour les développeurs d’Android et oubliez le Mac associé ou révoquez les autorisations de débogage USB. La déconnexion met fin à la session. Les autorisations et les fichiers enregistrés sont conservés.</p>
+      <p>Les fichiers exportés sont enregistrés à l’emplacement que vous choisissez. Supprimez les copies sur l’appareil avec son gestionnaire de fichiers et celles du Mac dans le Finder. Avant tout partage, vérifiez si le contenu ou le nom du fichier révèle des informations personnelles. Si vous choisissez un dossier synchronisé, partagez un export ou exécutez une commande qui contacte un autre service, le destinataire choisi peut recevoir ces données.</p>
+      <h2>Pages en ligne</h2>
+      <p>GitHub Pages héberge les versions en ligne de cette politique et de la page d’assistance. Lors d’une visite, GitHub enregistre et conserve l’adresse IP du visiteur à des fins de sécurité. La politique accessible dans les réglages de l’application est un fichier local et sa lecture ne contacte pas GitHub.</p>
+      <h2>Nous contacter au sujet de vos données</h2>
+      <p>Pour toute question sur vos données ou pour demander la suppression d’informations que vous nous avez envoyées, écrivez à <a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a>. Lorsque vous nous écrivez, nous recevons votre adresse e-mail, votre message et les fichiers que vous choisissez de joindre. Nous les utilisons pour traiter votre demande.</p>
+    </article>
+    <article lang="es" id="es" aria-labelledby="title-es" tabindex="-1">
+      <h1 id="title-es">Política de privacidad</h1>
+      <p><time datetime="2026-12-05">Actualizada el 5 de diciembre de 2026</time></p>
+      <p>Wuxi Chiteng Software Development Co., Ltd. opera esta aplicación.</p>
+      <p>Esta política se aplica a MiJi ADB Tools para macOS. Puedes usar la app sin una cuenta. No contiene publicidad ni herramientas de análisis de uso. No envía automáticamente el contenido de los dispositivos, sus identificadores ni los informes de diagnóstico al desarrollador o a un servicio de análisis.</p>
+      <h2>Conexión de dispositivos</h2>
+      <p>La app utiliza un servicio ADB local en el Mac para detectar y conectar dispositivos. Puede compartir un servicio compatible con otras herramientas de desarrollo. Las conexiones USB y Wi-Fi utilizan el identificador del dispositivo, su modelo, la versión de Android y el estado de la conexión. Bonjour detecta servicios de depuración inalámbrica en tu red. ADB utiliza la dirección, el puerto y el código que introduces para vincular el dispositivo. Para futuras conexiones, pueden conservarse claves de autenticación en el Mac y autorizaciones en Android.</p>
+      <h2>Datos a los que acceden las herramientas</h2>
+      <p>Las herramientas actúan sobre el dispositivo seleccionado. El gestor de aplicaciones lee las apps instaladas, sus versiones e iconos. Las transferencias de archivos y la instalación de APK utilizan los archivos que eliges. La duplicación de pantalla transmite la imagen de Android al Mac y envía tus acciones de control a Android. Logcat, el shell y los informes de errores pueden contener comandos, actividad de las apps, identificadores de dispositivos y otros datos personales.</p>
+      <h2>Dónde se guardan los datos</h2>
+      <p>El idioma y los favoritos se guardan en el Mac. Cada favorito puede incluir un alias, el modelo, un identificador de dispositivo o conexión y un identificador de hardware. Los iconos se mantienen en memoria para la lista actual. Las capturas de pantalla se guardan en Pictures y las grabaciones en Movies, en el dispositivo. El Mac usa archivos temporales para las vistas previas de vídeo y los informes de errores. La app intenta eliminarlos al terminar. Si se interrumpe la operación, pueden quedar copias. La salida de Logcat y Shell se mantiene en la sesión del dispositivo. Las copias exportadas permanecen donde las guardes.</p>
+      <h2>Tus opciones</h2>
+      <p>Quita una entrada de Favoritos para borrar la ficha del dispositivo. Puedes cambiar el idioma en Ajustes. Para revocar una autorización, abre las opciones de desarrollador de Android y olvida el Mac vinculado o revoca las autorizaciones de depuración USB. Al desconectarte termina la sesión. Las autorizaciones y los archivos guardados se conservan.</p>
+      <p>Las exportaciones se guardan en el destino que elijas. Puedes borrar las copias del dispositivo con su gestor de archivos y las del Mac en el Finder. Antes de compartir un archivo, revisa si su contenido o nombre incluye datos personales. Si eliges una carpeta sincronizada, compartes una exportación o ejecutas un comando que contacta con otro servicio, el destino elegido puede recibir esos datos.</p>
+      <h2>Páginas web</h2>
+      <p>GitHub Pages aloja las versiones en línea de esta política y de la página de soporte. Cuando se visitan, GitHub registra y almacena la dirección IP del visitante por motivos de seguridad. La política que se abre en los ajustes de la aplicación se lee desde un archivo local sin conectarse a GitHub.</p>
+      <h2>Consultas de privacidad</h2>
+      <p>Para hacer una consulta de privacidad o pedir que eliminemos información que nos enviaste, escribe a <a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a>. Cuando nos escribes, recibimos tu dirección de correo, el mensaje y los archivos que decidas adjuntar. Usamos estos datos para atender tu solicitud.</p>
+    </article>
+    <article lang="pt-BR" id="pt-BR" aria-labelledby="title-pt-BR" tabindex="-1">
+      <h1 id="title-pt-BR">Política de privacidade</h1>
+      <p><time datetime="2026-12-05">Atualizada em 5 de dezembro de 2026</time></p>
+      <p>A empresa Wuxi Chiteng Software Development Co., Ltd. opera este aplicativo.</p>
+      <p>Esta política se aplica ao MiJi ADB Tools para macOS. Você pode usar o app sem conta. Ele não exibe anúncios nem faz análise de uso. O app não envia automaticamente o conteúdo dos dispositivos, seus identificadores ou relatórios de diagnóstico ao desenvolvedor ou a um serviço de análise.</p>
+      <h2>Conexão de dispositivos</h2>
+      <p>O app usa um serviço ADB local no Mac para encontrar e conectar dispositivos. Outras ferramentas de desenvolvimento podem compartilhar esse serviço se ele for compatível. As conexões USB e Wi-Fi usam o identificador do dispositivo, o modelo, a versão do Android e o estado da conexão. O Bonjour identifica serviços de depuração sem fio na sua rede. O ADB usa o endereço, a porta e o código informados para parear o dispositivo. Para conexões futuras, as chaves de autenticação podem ficar no Mac e as autorizações no Android.</p>
+      <h2>Dados acessados pelas ferramentas</h2>
+      <p>As ferramentas atuam no dispositivo selecionado. O gerenciador de aplicativos lê os apps instalados, suas versões e ícones. A transferência de arquivos e a instalação de APKs usam os arquivos que você escolher. O espelhamento envia a imagem da tela do Android ao Mac e as suas ações de controle de volta ao Android. O Logcat, o shell e os relatórios de erros podem conter comandos, atividades dos apps, identificadores de dispositivos e outros dados pessoais.</p>
+      <h2>Onde os dados ficam</h2>
+      <p>O idioma e os favoritos ficam salvos no Mac. Um favorito pode incluir um apelido, o modelo, um identificador de dispositivo ou de conexão e um identificador de hardware. Os ícones dos apps ficam na memória para a lista atual. As capturas de tela são salvas em Pictures e as gravações em Movies no dispositivo. O Mac usa arquivos temporários para prévias de vídeo e relatórios de erros. O app tenta removê-los após o uso. Uma interrupção pode deixar cópias. A saída do Logcat e do Shell fica na sessão do dispositivo. As cópias exportadas permanecem no local onde você as salva.</p>
+      <h2>Seus controles</h2>
+      <p>Remova uma entrada dos favoritos para apagar o registro daquele dispositivo. O idioma pode ser alterado nos ajustes. Para revogar uma autorização, abra as opções do desenvolvedor no Android e esqueça o Mac pareado ou revogue as autorizações de depuração USB. Desconectar encerra a sessão do app. As autorizações e os arquivos salvos são mantidos.</p>
+      <p>Os arquivos exportados são gravados no destino que você escolher. Apague as cópias no dispositivo com o gerenciador de arquivos e as do Mac pelo Finder. Antes de compartilhar um arquivo, confira se o conteúdo ou o nome contém informações pessoais. Se você escolher uma pasta sincronizada, compartilhar um arquivo exportado ou executar um comando que entre em contato com outro serviço, o destino escolhido poderá receber esses dados.</p>
+      <h2>Páginas na web</h2>
+      <p>As versões on-line desta política e da página de suporte ficam no GitHub Pages. Ao acessar essas páginas, o GitHub registra e armazena o endereço IP do visitante para fins de segurança. Nos ajustes do aplicativo, a política é lida de um arquivo local sem acessar o GitHub.</p>
+      <h2>Contato sobre privacidade</h2>
+      <p>Para tirar dúvidas sobre privacidade ou solicitar a exclusão de informações que você nos enviou, escreva para <a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a>. Ao receber seu e-mail, usamos o endereço do remetente, o conteúdo da mensagem e os arquivos que você decidir anexar para atender à sua solicitação.</p>
+    </article>
+    <article lang="ru" id="ru" aria-labelledby="title-ru" tabindex="-1">
+      <h1 id="title-ru">Политика конфиденциальности</h1>
+      <p><time datetime="2026-12-05">Обновлено 5 декабря 2026 года</time></p>
+      <p>Оператор приложения — Wuxi Chiteng Software Development Co., Ltd.</p>
+      <p>Эта политика относится к приложению MiJi ADB Tools для macOS. Учётная запись не требуется. В приложении нет рекламы и аналитики использования. Содержимое устройств, идентификаторы и диагностические отчёты не отправляются автоматически разработчику или сервисам аналитики.</p>
+      <h2>Подключение устройств</h2>
+      <p>Для обнаружения и подключения устройств приложение использует локальную службу ADB на Mac. Если служба совместима, её можно использовать совместно с другими средствами разработки. При подключении по USB или Wi-Fi приложение считывает идентификаторы устройства, модель, версию Android и состояние подключения. Bonjour обнаруживает службы беспроводной отладки в локальной сети. Для сопряжения ADB использует введённые вами адрес, порт и код. Для последующих подключений ADB может хранить ключи аутентификации на Mac, а Android — запись о доверии к этому Mac.</p>
+      <h2>К каким данным обращаются инструменты</h2>
+      <p>Операции выполняются для выбранного устройства. Для управления приложениями считываются названия, версии и значки установленных приложений. Для передачи файлов и установки APK используются выбранные вами файлы. При трансляции экрана изображение с Android передаётся на Mac, а управляющие команды — на Android. В журналах Logcat, командах и выводе Shell, а также в отчётах об ошибках могут содержаться сведения о работе приложений, идентификаторы устройства и другие персональные данные.</p>
+      <h2>Где хранятся данные</h2>
+      <p>Язык интерфейса и избранные устройства сохраняются на Mac. Запись в избранном может включать заданное вами имя, модель, идентификатор устройства или соединения, а также аппаратный идентификатор. Значки приложений хранятся в памяти для текущего списка. Снимки экрана сохраняются на устройстве в папке Pictures, видеозаписи — в Movies. Для просмотра записей и работы с отчётами об ошибках создаются временные файлы на Mac. Когда эти файлы больше не нужны, приложение пытается их удалить. При прерывании операции копии могут сохраниться. Вывод Logcat и Shell хранится в сеансе устройства. Экспортированные копии остаются там, куда вы их сохранили.</p>
+      <h2>Управление данными</h2>
+      <p>Чтобы удалить сохранённую запись об устройстве, уберите её из избранного. Язык можно изменить в настройках. Чтобы отозвать доверие, на Android в параметрах разработчика удалите Mac из списка сопряжённых устройств или отзовите разрешения на отладку по USB. При отключении завершается сеанс приложения, но запись о доверии и сохранённые файлы остаются.</p>
+      <p>Файлы экспортируются в выбранное вами место. Копии на Android можно удалить через файловый менеджер устройства, а на Mac — через Finder. Перед отправкой файла проверьте, нет ли персональных данных в его содержимом и имени. Если вы выберете синхронизируемую папку, поделитесь файлом или выполните команду, которая обращается к другой службе, получатель или служба могут получить эти данные.</p>
+      <h2>Страницы в интернете</h2>
+      <p>Онлайн-версии этой политики и страницы поддержки размещаются на GitHub Pages. При их посещении GitHub регистрирует и хранит IP-адрес посетителя в целях безопасности. В настройках приложения политика открывается из локального файла без обращения к GitHub.</p>
+      <h2>Обращения по вопросам конфиденциальности</h2>
+      <p>Если у вас есть вопросы о конфиденциальности или вы хотите попросить удалить ранее отправленные нам сведения, напишите на <a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a>. Когда вы пишете нам, мы получаем ваш адрес электронной почты, текст письма и файлы, которые вы решили приложить. Мы используем их для обработки вашего обращения.</p>
+    </article>
+    <article lang="en" id="en" aria-labelledby="title-en" tabindex="-1">
+      <h1 id="title-en">Privacy policy</h1>
+      <p><time datetime="2026-12-05">Updated 5 December 2026</time></p>
+      <p>Wuxi Chiteng Software Development Co., Ltd. operates this app.</p>
+      <p>This policy covers the MiJi ADB Tools app for macOS. You can use it without an account. The app includes no ads or usage analytics. It does not automatically send device content, identifiers or diagnostic reports to the developer or to an analytics service.</p>
+      <h2>Connecting devices</h2>
+      <p>To find and connect devices, the app uses a local ADB service on your Mac. It can share a compatible service with other developer tools. USB and Wi-Fi connections use device identifiers, model, Android version and connection status. Bonjour discovers wireless debugging services on your network. ADB uses the address, port and pairing code you enter to pair with the device. ADB can retain authentication keys on the Mac and trust records on Android for later connections.</p>
+      <h2>What the tools access</h2>
+      <p>The tools operate on the selected device. App management reads installed apps, versions and icons. File transfers and APK installation use the files you choose. Mirroring sends the Android screen to your Mac and your control input back to Android. Logcat, Shell and bug reports can contain commands, app activity, device identifiers and other personal information.</p>
+      <h2>Where data stays</h2>
+      <p>Language settings and favorites are saved on the Mac. Favorites can include an alias, model, device or connection identifier and hardware identifier. App icons are held in memory for the current list. Screenshots and recordings are saved in Pictures and Movies on the device. The Mac uses temporary files for video previews and bug reports. The app attempts to remove temporary files when finished; an interruption can leave copies behind. Logcat and Shell output are held in the device session. Exported copies remain where you save them.</p>
+      <h2>Your controls</h2>
+      <p>Remove an entry in Favorites to delete that saved device, or change the language in Settings. To revoke trust, use the Android developer options to forget the paired Mac or revoke USB debugging authorizations. Disconnecting ends the app session; it does not revoke trust or erase saved files.</p>
+      <p>Exports are written to the destination you select. Delete device copies in the device file manager and Mac copies in Finder. Before you share a file, check its contents and name for personal information. If you choose a synced folder, share an export or run a command that contacts another service, the destination you choose may receive that data.</p>
+      <h2>Online pages</h2>
+      <p>GitHub Pages hosts the online versions of this policy and the support page. When you visit either page, GitHub records and stores your IP address for security. Opening the policy in the app’s settings reads a local file without contacting GitHub.</p>
+      <h2>Privacy inquiries</h2>
+      <p>For privacy questions or to request deletion of information you previously sent us, email <a href="mailto:support@chitengruanjian.com">support@chitengruanjian.com</a>. When you email us, we receive your email address, message, and any files you choose to attach. We use them to handle your request.</p>
+    </article>
+  </main>
+</body>
+</html>
